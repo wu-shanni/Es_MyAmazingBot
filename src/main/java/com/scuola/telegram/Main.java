@@ -1,5 +1,9 @@
 package com.scuola.telegram;
 
+
+//8845761560:AAH5gtoHVs5Ge-uT14Ox16QwzrbEybzw88A
+
+
 import com.scuola.telegram.bot.MyAmazingBot;
 import com.scuola.telegram.config.ConfigurationManager;
 import org.telegram.telegrambots.longpolling.TelegramBotsLongPollingApplication;
