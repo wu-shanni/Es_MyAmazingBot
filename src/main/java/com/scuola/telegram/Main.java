@@ -8,7 +8,8 @@ import com.scuola.telegram.bot.MyAmazingBot;
 import com.scuola.telegram.config.ConfigurationManager;
 import org.telegram.telegrambots.longpolling.TelegramBotsLongPollingApplication;
 
-public class Main {
+public class
+Main {
     public static void main(String[] args) {
         // Recuperiamo il token dal file .env tramite il Singleton ConfigurationManager
         ConfigurationManager config = ConfigurationManager.getInstance();
